@@ -1,0 +1,117 @@
+/* * Your Name (Last, First) and Student ID
+ * YourTeamMate1 Name (Last, First) and Student ID
+ * YourTeamMate2 Name (Last, First) and Student ID
+ *
+ * Font Used: 'Inter' (sans-serif)
+ * Primary Color: #004a9e (UTA Blue)
+ */
+
+/* Import the font */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+/* CSS Variables for a modern palette */
+:root {
+  --primary-color: #004a9e;
+  --primary-color-dark: #003b7e;
+  --secondary-color: #fafafa; /* CHANGED - Very light grey */
+  --text-color: #2c3e50; /* Softer black */
+  --text-color-light: #6a737d;
+  --border-color: #e1e4e8;
+  --card-shadow: 0 6px 20px rgba(40, 56, 100, 0.07);
+  --glass-bg: rgba(255, 255, 255, 0.1);
+}
+/* Mobile-First Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--secondary-color);
+  color: var(--text-color);
+  line-height: 1.6;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom Scrollbar */
+body::-webkit-scrollbar {
+  width: 8px;
+}
+body::-webkit-scrollbar-track {
+  background: var(--secondary-color);
+}
+body::-webkit-scrollbar-thumb {
+  background-color: var(--primary-color-dark);
+  border-radius: 10px;
+  border: 2px solid var(--secondary-color);
+}
+
+a {
+  color: var(--primary-color);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* Global Container for main content */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.5rem 1rem;
+}
+
+/* Global Button Style */
+.btn {
+  display: inline-block;
+  background-color: var(--primary-color);
+  color: #fff;
+  padding: 0.8rem 1.5rem;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  text-align: center;
+  transition: all 0.2s ease-in-out;
+  box-shadow: 0 4px 10px rgba(0, 74, 158, 0.2);
+}
+
+.btn:hover {
+  background-color: var(--primary-color-dark);
+  color: #fff;
+  text-decoration: none;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(0, 74, 158, 0.3);
+}
+
+/* Accessibility: Better Focus Ring */
+*:focus-visible {
+  outline: 3px solid var(--primary-color);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* Utility class for screen readers only (Accessibility) */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}

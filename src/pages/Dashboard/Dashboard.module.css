@@ -1,0 +1,49 @@
+.title {
+  color: var(--primary-color);
+  margin-bottom: 0.25rem;
+}
+
+.subtitle {
+  font-size: 1.1rem;
+  color: var(--text-color-light);
+  margin-bottom: 2rem;
+}
+
+/* --- Mobile-First Card Grid --- */
+.cardGrid {
+  display: flex;
+  flex-direction: column; /* Stack cards on mobile */
+  gap: 1.5rem;
+}
+
+/* --- Desktop Grid --- */
+@media (min-width: 992px) {
+  .cardGrid {
+    flex-direction: row; /* Put cards in a row on desktop */
+  }
+
+  /* This makes each card take up equal space */
+  .cardGrid > * {
+    flex: 1;
+  }
+}
+/* --- ADD THESE STYLES --- */
+
+.sectionTitle {
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: var(--text-color);
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+}
+
+.divider {
+  border: none;
+  border-top: 1px solid var(--border-color);
+  margin: 2.5rem 0 0.5rem 0;
+}
+
+.adminLink {
+  text-decoration: none;
+  color: inherit;
+}
